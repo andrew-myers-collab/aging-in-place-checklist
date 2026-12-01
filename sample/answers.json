@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "saved": "2026-03-01",
+  "answers": {
+    "ENTRY-01": "yes", "ENTRY-02": "yes", "ENTRY-03": "na", "ENTRY-04": "yes",
+    "ENTRY-05": "yes", "ENTRY-07": "no", "ENTRY-08": "no",
+    "LIV-01": "no", "LIV-02": "yes", "LIV-03": "yes", "LIV-04": "yes",
+    "LIV-05": "yes", "LIV-06": "yes", "LIV-07": "na",
+    "KIT-01": "no", "KIT-02": "yes", "KIT-03": "no", "KIT-04": "yes",
+    "KIT-05": "yes", "KIT-06": "na", "KIT-07": "yes", "KIT-08": "yes",
+    "BATH-01": "yes", "BATH-02": "yes", "BATH-03": "no", "BATH-05": "na",
+    "BATH-06": "no", "BATH-08": "yes",
+    "BED-01": "yes", "BED-02": "yes", "BED-03": "unsure", "BED-04": "yes",
+    "STAIR-01": "unsure", "STAIR-02": "yes", "STAIR-04": "yes",
+    "LAUN-01": "na", "LAUN-02": "unsure", "LAUN-03": "na",
+    "HOME-02": "no", "HOME-06": "no"
+  }
+}

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aging in place home safety checklist</title>
+<style>
+  :root { --ink:#1b1b1b; --bg:#fbfaf7; --line:#b9b4a8; --accent:#1d4e7a; --warn:#fff3cd; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:18px/1.5 Georgia, "Times New Roman", serif; color:var(--ink); background:var(--bg); }
+  header, main { max-width:60rem; margin:0 auto; padding:0 1rem; }
+  h1 { font-size:1.6rem; margin:1rem 0 .5rem; }
+  #notice { border:2px solid var(--ink); background:var(--warn); padding:.6rem 1rem; margin:.5rem 0; }
+  .privacy { font-size:.9rem; margin:.3rem 0 1rem; }
+  #tabs { display:flex; flex-wrap:wrap; gap:.4rem; margin:.5rem 0 1rem; }
+  #tabs button { font:inherit; padding:.4rem .8rem; border:2px solid var(--accent); background:#fff; color:var(--accent); border-radius:6px; cursor:pointer; }
+  #tabs button[aria-selected="true"] { background:var(--accent); color:#fff; }
+  .item { border:1px solid var(--line); background:#fff; padding:.7rem 1rem; margin:.6rem 0; border-radius:6px; }
+  .item p { margin:0 0 .4rem; font-weight:bold; }
+  .choices label { margin-right:1rem; white-space:nowrap; }
+  .choices input { width:1.2rem; height:1.2rem; vertical-align:middle; }
+  details { margin-top:.4rem; font-size:.95rem; }
+  .tools { display:flex; flex-wrap:wrap; gap:.6rem; margin:1rem 0; align-items:center; }
+  .tools button, .tools label.file { font:inherit; padding:.5rem 1rem; border:2px solid var(--accent); background:#fff; color:var(--accent); border-radius:6px; cursor:pointer; }
+  #summary { border:1px solid var(--line); background:#fff; padding:.7rem 1rem; margin:1rem 0; border-radius:6px; }
+  #summary ol { padding-left:1.4rem; }
+  #summary li { margin-bottom:.6rem; }
+  .tag { display:inline-block; font-size:.8rem; border:1px solid var(--ink); border-radius:4px; padding:0 .4rem; margin-left:.3rem; }
+  #msg { min-height:1.5rem; font-weight:bold; }
+  .hidden { display:none; }
+  button:focus-visible, input:focus-visible, summary:focus-visible { outline:3px solid #e08a00; outline-offset:2px; }
+  @media print {
+    #tabs, .tools, #rooms, #msg, .privacy { display:none !important; }
+    body { background:#fff; font-size:13pt; }
+    #notice { background:#fff; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Aging in place home safety checklist</h1>
+  <p id="notice">This checklist is a general safety aid. It is not medical advice and does not replace a visit by a health professional, a licensed contractor, or your fire department. If you have fallen or feel unsafe, tell your doctor.</p>
+  <p class="privacy">This page makes no network requests. Your answers stay on this device. The saved file holds only item IDs and answers, with no names, addresses, or health details.</p>
+</header>
+<main>
+  <div id="tabs" role="tablist" aria-label="Rooms"></div>
+  <div id="rooms"></div>
+  <div class="tools">
+    <button type="button" id="print">Print action list</button>
+    <button type="button" id="save">Save answers</button>
+    <button type="button" id="loadBtn">Load answers</button>
+    <input type="file" id="load" accept="application/json,.json" class="hidden" aria-label="Choose a saved answers file">
+    <button type="button" id="clear">Clear all answers</button>
+  </div>
+  <div id="msg" role="status" aria-live="polite"></div>
+  <section id="summary" aria-label="Summary">
+    <h2>Summary</h2>
+    <div id="counts"></div>
+    <h3>Action list</h3>
+    <div id="actions"></div>
+  </section>
+</main>
+<script src="src/items.js"></script>
+<script src="src/checklist.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>
