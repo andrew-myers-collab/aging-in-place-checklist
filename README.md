@@ -2,6 +2,8 @@
 
 # aging-in-place-checklist
 
+[![ci](https://github.com/andrew-myers-collab/aging-in-place-checklist/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/aging-in-place-checklist/actions/workflows/ci.yml)
+
 Many older adults want to stay in their own home. Small hazards such as loose rugs, dark stairs, or a missing smoke alarm are easy to miss and cheap to fix. This page walks through the home room by room with Yes, No, Not sure, or N/A answers and prints a short, ordered action list. It is one HTML page, one data file, and a small tested module. It has no dependencies.
 
 ## Quick start
